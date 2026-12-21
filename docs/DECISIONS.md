@@ -222,6 +222,6 @@ Read this before changing product, design or workflow, and add every new decisio
 - **Phones are a first-class width** (2026-11-10): every control is at least 44 px to tap on a phone, information is never hover-only (a tap shows it), the welcome scrolls instead of being cut off, the composer stays above the on-screen keyboard (`interactive-widget=resizes-content` for Android, `components/app/useVisualViewport.ts` for iOS), and a guest's human check only runs on the chat page.
   `tests/e2e/phone.spec.ts` checks the first screen, the tour and a signed-in chat at 320, 375, 390 and 414 px.
 
-- Release-kit from the first commit: Conventional Commits, a weekly release train gated on CI and the commit check, pre-push guard.
+- Release-kit from the first commit: Conventional Commits, releases cut by hand (the weekly release train was removed on 2026-12-21), pre-push guard.
 - Every rule in `docs/LESSONS.md` has a lint rule or a test.
 - The repo is private while it is built; CI runs on GitHub-hosted runners.

@@ -4,8 +4,6 @@ on:
   push:
     branches: [main]
   pull_request:
-  # The release train starts CI on its release commit this way (pushes made
-  # with GITHUB_TOKEN start no workflows).
   workflow_dispatch:
 
 permissions:
