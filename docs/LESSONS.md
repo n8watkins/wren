@@ -20,4 +20,4 @@ Each one has a rule here, and each rule has a check that fails CI if the mistake
 | Prompts, emails and ids in logs | Logs hold event names, counts and codes | `lib/log.ts` keeps a closed field list (unit test); `no-console` lint rule everywhere else |
 | No security headers | Strict headers and a per-request nonce CSP on every response | Unit tests of the policy; E2E checks the headers on pages, APIs and 404s and that the nonce changes |
 | Features that silently don't work | Each feature has an E2E test and a health check | `/api/health` reports database, Durable Objects, configuration, chat, voice, research, memory, both sign-in methods, and the daily real call to every model and search service (`tests/e2e/model-check-api.spec.ts`) |
-| Dead code and stale dependencies | One implementation of each thing; dependencies kept current | `knip` in CI; Dependabot and the weekly OSV scan from release-kit |
+| Dead code and stale dependencies | One implementation of each thing; dependencies kept current | `knip` in CI; Dependabot updates and alerts |

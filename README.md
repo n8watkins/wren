@@ -34,7 +34,7 @@ npm run magic-link               # the sign-in link for the address you entered
 
 Tests: `npm run test:unit` and `npm run test:e2e` (desktop and phone widths, against mocks of Gemini, Gemini Live and Tavily).
 
-More: `docs/DECISIONS.md` (why things are the way they are), `docs/LESSONS.md` (the security rules and what enforces them), `docs/DEPLOY.md`, `docs/NEXT_STEPS.md`, `RELEASING.md`.
+More: `docs/DECISIONS.md` (why things are the way they are), `docs/LESSONS.md` (the security rules and what enforces them), `docs/DEPLOY.md`, `docs/NEXT_STEPS.md`.
 
 ## License
 

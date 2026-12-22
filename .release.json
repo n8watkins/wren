@@ -1,6 +1,8 @@
 {
   "versionFiles": [],
-  "workflows": "package",
   "repository": "n8watkins/wren",
-  "visibility": "public"
+  "visibility": "public",
+  "level": "light",
+  "branchRules": false,
+  "squashOnly": true
 }
